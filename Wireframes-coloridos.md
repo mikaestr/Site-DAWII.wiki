@@ -3,7 +3,7 @@ Depois de definir a identidade visual da página e também como vai ser seu esqu
 Abaixo o resultado que obtive colorindo os wireframes: 
 ***
 
-![](https://github.com/MikaelaEstrade/Site---DAWII/blob/master/WFhomeuserC.png)
+![](https://github.com/MikaelaEstrade/Site---DAWII/blob/master/wiki/WFhomeuserC.png)
 
-![](https://github.com/MikaelaEstrade/Site---DAWII/blob/master/WFhomeadminC.png)
+![](https://github.com/MikaelaEstrade/Site---DAWII/blob/master/wiki/WFhomeadminC.png)
 
