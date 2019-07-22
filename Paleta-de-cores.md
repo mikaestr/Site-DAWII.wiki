@@ -7,4 +7,4 @@ Para esse sistema escolhi utilizar cores neutras com uma cor em destaque, que é
 * Cor 4: #DCDCDC - Cinza claro
 * Cor 5: #000000 - Preto
 
-![](https://github.com/MikaelaEstrade/Site---DAWII/blob/master/paletadecores.png)
+![](https://github.com/MikaelaEstrade/Site---DAWII/blob/master/wiki/paletadecores.png)
